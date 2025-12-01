@@ -1,0 +1,9 @@
+資料夾內容  ， alt + 滑鼠(左 兩下)  
+
+netbeans
+移動 		alt  + shift 上下鍵
+複製文字 	ctrl + shift 上下鍵
+
+eclipse
+移動 		alt + 上下鍵
+複製文字 	alt + ctrl + 上下鍵
